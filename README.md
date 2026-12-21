@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/yuvrajcs-dev/DSA-Leetcode-Problems/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/yuvrajcs-dev/DSA-Leetcode-Problems/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/yuvrajcs-dev/DSA-Leetcode-Problems/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/yuvrajcs-dev/DSA-Leetcode-Problems/tree/master/2104-sum-of-subarray-ranges) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/yuvrajcs-dev/DSA-Leetcode-Problems/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2615-sum-of-distances](https://github.com/yuvrajcs-dev/DSA-Leetcode-Problems/tree/master/2615-sum-of-distances) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/yuvrajcs-dev/DSA-Leetcode-Problems/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -306,5 +307,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0143-reorder-list](https://github.com/yuvrajcs-dev/DSA-Leetcode-Problems/tree/master/0143-reorder-list) |
+| [2104-sum-of-subarray-ranges](https://github.com/yuvrajcs-dev/DSA-Leetcode-Problems/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/yuvrajcs-dev/DSA-Leetcode-Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/yuvrajcs-dev/DSA-Leetcode-Problems/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
