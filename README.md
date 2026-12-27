@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3718-smallest-missing-multiple-of-k](https://github.com/yuvrajcs-dev/DSA-Leetcode-Problems/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/yuvrajcs-dev/DSA-Leetcode-Problems/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/yuvrajcs-dev/DSA-Leetcode-Problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/yuvrajcs-dev/DSA-Leetcode-Problems/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/yuvrajcs-dev/DSA-Leetcode-Problems/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/yuvrajcs-dev/DSA-Leetcode-Problems/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/yuvrajcs-dev/DSA-Leetcode-Problems/tree/master/3886-sum-of-sortable-integers) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/yuvrajcs-dev/DSA-Leetcode-Problems/tree/master/3591-check-if-any-element-has-prime-frequency) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/yuvrajcs-dev/DSA-Leetcode-Problems/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/yuvrajcs-dev/DSA-Leetcode-Problems/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/yuvrajcs-dev/DSA-Leetcode-Problems/tree/master/3842-toggle-light-bulbs) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/yuvrajcs-dev/DSA-Leetcode-Problems/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Prefix Sum
 |  |
@@ -161,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/yuvrajcs-dev/DSA-Leetcode-Problems/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3536-maximum-product-of-two-digits](https://github.com/yuvrajcs-dev/DSA-Leetcode-Problems/tree/master/3536-maximum-product-of-two-digits) |
 | [3731-find-missing-elements](https://github.com/yuvrajcs-dev/DSA-Leetcode-Problems/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/yuvrajcs-dev/DSA-Leetcode-Problems/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/yuvrajcs-dev/DSA-Leetcode-Problems/tree/master/3886-sum-of-sortable-integers) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/yuvrajcs-dev/DSA-Leetcode-Problems/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## String
@@ -221,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/yuvrajcs-dev/DSA-Leetcode-Problems/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/yuvrajcs-dev/DSA-Leetcode-Problems/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/yuvrajcs-dev/DSA-Leetcode-Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/yuvrajcs-dev/DSA-Leetcode-Problems/tree/master/3842-toggle-light-bulbs) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/yuvrajcs-dev/DSA-Leetcode-Problems/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Number Theory
 |  |
